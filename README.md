@@ -1,3 +1,3 @@
 # First-repo
 This is my first Git repository.
-Author - Satyam
+Author - Satyam Pandit
